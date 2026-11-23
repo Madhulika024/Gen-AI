@@ -1,0 +1,67 @@
+[
+  {
+    "request_id": "cafa275b-bc45-4edb-b182-52eafd6671b1",
+    "timestamp": "2026-11-23T03:12:33.306294+00:00",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "Give one reason to log every LLM call.",
+    "system": "Answer in one sentence.",
+    "text": "Logging every LLM call is essential for debugging and tracing complex chains of prompts and responses to identify where errors or unexpected behaviors occur.",
+    "input_tokens": 17,
+    "output_tokens": 26,
+    "thinking_tokens": 0,
+    "latency_ms": 543.6,
+    "cost_usd": 7.01e-05,
+    "attempts": 1,
+    "ok": true,
+    "error": null,
+    "tags": {
+      "experiment": "exp03"
+    },
+    "total_tokens": 43
+  },
+  {
+    "request_id": "7fb1e4c6-1ce2-436b-bee5-0e16301f09ed",
+    "timestamp": "2026-11-23T03:12:39.495885+00:00",
+    "provider": "flaky-fake",
+    "model": "fake-model",
+    "prompt": "retry test",
+    "system": null,
+    "text": "Echo: retry test",
+    "input_tokens": 2,
+    "output_tokens": 3,
+    "thinking_tokens": 0,
+    "latency_ms": 1932.6,
+    "cost_usd": 0.0,
+    "attempts": 3,
+    "ok": true,
+    "error": null,
+    "tags": {
+      "experiment": "exp03",
+      "case": "retry_503"
+    },
+    "total_tokens": 5
+  },
+  {
+    "request_id": "b51e472d-250a-4b43-b725-99220ec3b6bc",
+    "timestamp": "2026-11-23T03:12:41.976569+00:00",
+    "provider": "flaky-fake",
+    "model": "fake-model",
+    "prompt": "bad request test",
+    "system": null,
+    "text": "",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "thinking_tokens": 0,
+    "latency_ms": 0.0,
+    "cost_usd": 0.0,
+    "attempts": 1,
+    "ok": false,
+    "error": "simulated HTTP 400",
+    "tags": {
+      "experiment": "exp03",
+      "case": "error_400"
+    },
+    "total_tokens": 0
+  }
+]
